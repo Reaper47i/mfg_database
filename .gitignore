@@ -1,0 +1,23 @@
+# Database dumps
+*.sql.gz
+*.dump
+*.backup
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+venv/
+__pycache__/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
