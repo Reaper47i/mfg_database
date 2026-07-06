@@ -1,0 +1,21 @@
+Requirement
+      ↓
+ER Diagram
+      ↓
+Normalization
+      ↓
+Schema SQL
+      ↓
+Migration Script
+      ↓
+Seed Data
+      ↓
+Queries
+      ↓
+Indexes
+      ↓
+Performance Testing
+      ↓
+Version Control
+      ↓
+Documentation
